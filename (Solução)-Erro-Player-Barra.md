@@ -5,7 +5,8 @@ Tem que ter PHP 5.6.30 ou inferior pois há uma função que não esta disponív
 Configure a conexão no arquivo /home/painel/public_html/player/inc/conecta-remoto.php
 
 Agora edite o arquivo /etc/httpd/conf/httpd.conf e verifique se existe ao final, se não adicione, caso esteja errado edite:
-```<Directory "/home/painel/public_html/player/">
+```
+<Directory "/home/painel/public_html/player/">
  Options Indexes FollowSymLinks
  AllowOverride All
  Order allow,deny
@@ -24,7 +25,8 @@ Agora edite o arquivo /etc/httpd/conf/httpd.conf e verifique se existe ao final,
  ServerAlias [player.audiobrazil.ml](http://player.audiobrazil.ml/)
  ErrorLog /home/painel/public_html/player/error.log
  CustomLog /home/painel/public_html/player/requests.log combined
-</VirtualHost>```
+</VirtualHost>
+```
 Verifique se alinha NameVirtualHost *:80 está comentada, se tiver, descomente.
 
 Obs: em audiobrazil.ml coloquem o endereço correto.
