@@ -33,7 +33,7 @@ Obs: em audiobrazil.ml coloquem o endereço correto.
 Execute o comando no terminal:
 service httpd restart
 É importante que crie as entradas "A" no zona dns, veja um exemplo na imagem abaixo.
-![](https://groups.google.com/group/voxtream/attach/57f142525dc96/2cac5e86-9186-4a55-b742-7817aa762c27.jpg?part=0.1&view=1)
+![Imgur](https://i.imgur.com/RxkEVZR.jpg)
 
 
 Pronto!
